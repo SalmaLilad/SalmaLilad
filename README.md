@@ -22,7 +22,7 @@ I’m **Saanvi Rangarajan**, a high school sophomore from Minnesota developing *
 - **Stanford AIMI High School Internship** — 1st Place (Perfect Methodology Score) for multimodal pneumonia detection and localization
 - Researching generative AI + Bayesian CNNs for early triage of visible GI bleeding (**ColoScreen**)
 - Investigating recurrent architectures (LSTM/RNN with MC Dropout) to estimate normalized critical heat flux (CHF) margin 
-- Co-founder of **CodeUnity**, teaching free CS to 100+ underrepresented middle-school students across 9, 3 cohorts and four levelled courses with MIT BWSI hackathon sponsorship.
+- Co-founder of **CodeUnity**, teaching free CS to 100+ underrepresented middle-school students across 9 states, 3 cohorts and four levelled courses with MIT BWSI hackathon sponsorship.
 
 ---
 
