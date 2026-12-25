@@ -60,7 +60,7 @@ Python • C++ • Java • R • JavaScript/HTML/CSS   • Wolfram Language •
 **Machine Learning / Computer Vision**  
 PyTorch • scikit-learn • OpenCV • Albumentations • Stable Diffusion • LoRA • ComfyUI • Swin Transformer • Torchvision • Optuna
 
-**Data & bInfrastructure**  
+**Data & Infrastructure**  
 NumPy • Pandas • Matplotlib • Seaborn • Tableau • Beautiful Soup • Git/GitHub • Electron Microscopy
 
 ---
