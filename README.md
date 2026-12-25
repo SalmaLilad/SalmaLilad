@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Saanvi</h1>
 
 <p align="center">
-  <strong>Student Researcher | Applied AI & Medical Imaging</strong><br>
+  <strong>Student Researcher | Applied AI, Machine Learning & Medical Diagnostics</strong><br>
   Building robust, uncertainty-aware machine learning models for diagnostic medicine and engineering systems with real-world impact.
 </p>
 
