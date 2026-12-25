@@ -57,7 +57,7 @@ Medical Imaging AI • Uncertainty Quantification • Multimodal Learning • Do
 **Languages**  
 Python • C++ • Java • R • JavaScript/HTML/CSS   • Wolfram Language • MySQL • LaTeX• R • Bash
 
-**ML / CV**  
+**Machine Learning / Computer Vision**  
 PyTorch • scikit-learn • OpenCV • Albumentations • Stable Diffusion • LoRA • ComfyUI • Swin Transformer • Torchvision • Optuna
 
 **Data & bInfrastructure**  
