@@ -67,7 +67,7 @@ NumPy • Pandas • Matplotlib • Seaborn • Tableau • Beautiful Soup • G
 
 ### Education & Selected Coursework
 
-**Wayzata High School** (Sophomore) — Weighted GPA: **4.25**  
+**Wayzata High School** (Sophomore) — Unweighted GPA: **3.9** | Weighted GPA: **4.3**  
 - AP Calculus BC (Exam Score: 5) • AP Computer Science A • Concurrent Enrollment C++ (A)  
 - **UMTYMP** (University of Minnesota Talented Youth Mathematics Program): Linear Algebra, Differential Equations → Multivariable Calculus → Discrete Math & Applied Linear Algebra  
 
