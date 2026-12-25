@@ -77,6 +77,8 @@ Applied Engineering & AI + Computational Problem Solving (Advanced Track)
 **Leaf Courses**
 Dilemmas and Dangers in AI
 
+**Leaf Courses**  
+Dilemmas and Dangers in AI
 
 ---
 
