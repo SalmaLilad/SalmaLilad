@@ -41,8 +41,8 @@ I’m **Saanvi Rangarajan**, a high school sophomore from Minnesota developing *
 
 **[CodeUnity](https://codeunity.org)** — Co-Founder & Lead Instructor  
 Making computer science accessible by teaching “Coding through Art & Apps” to middle schoolers.  
-- 70+ students across 7 states and 3 countries  
-- Sponsored by **MIT Beaver Works Summer Institute**
+- 100+ students across 9 states, 3 cohorts and 4 leveled courses  
+- Hackathon sponsored by **MIT Beaver Works Summer Institute**
 
 **University of Minnesota Summer Computing Academy**  
 Instructor & Teaching Assistant under Prof. Maria Gini — delivered Python lectures and mentored students through end-to-end projects.
