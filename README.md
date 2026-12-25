@@ -74,6 +74,8 @@ NumPy • Pandas • Matplotlib • Seaborn • Tableau • Beautiful Soup • G
 **MIT Beaver Works Summer Institute**  
 Applied Engineering & AI + Computational Problem Solving (Advanced Track)
 
+**Leaf Courses**
+Dilemmas and Dangers in AI
 ---
 
 ### Selected Awards
