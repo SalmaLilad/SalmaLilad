@@ -80,13 +80,16 @@ Dilemmas and Dangers in AI
 
 ---
 
-### Selected Awards
+### Selected Honors & Awards
 
+- **NCWIT Aspirations in Computing** — National Honorable Mention
+- Society of Women Engineers **SWENext STEM in Action Award** (1 of 25 nationally)
+- **MIT Informatics Tournament** Winter 2026 - 3rd Place Beginner Open Division (2-girl team)
 - **Stanford AIMI Research Competition** — 1st Place & Perfect Methodology Score (2026)
 - **MIT Jameel Clinic AI & Healthcare Hackathon** — 1st Place (2026)
-- Society of Women Engineers **SWENext STEM in Action Award** (1 of 25 nationally)
-- NCWIT Aspirations in Computing — Minnesota State Honorable Mention
-- Scholastic Art & Writing Awards (2 Silver Keys)
+- **Scholastic Art & Writing Awards** (2 Silver Keys)
+- 3x National Spanish Exam Gold Medalist
+- University of Minnesota High School Honor Band Selection (2025 and 2026)
 
 ---
 
