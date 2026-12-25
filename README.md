@@ -101,6 +101,10 @@ Dilemmas and Dangers in AI
 </p>
 
 ![Saanvi's GitHub Stats](./profile/stats.svg)
+
+![Saanvi's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=salmalilad&theme=transparent)
+
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=salmalilad&theme=transparent)
 ### Connect with Me
 
 - **Email:** [saanvi.research@gmail.com](mailto:saanvi.research@gmail.com)
