@@ -100,11 +100,10 @@ Dilemmas and Dangers in AI
   <img src="https://github-readme-stats-phi-nine-57.vercel.app/api/top-langs/?username=SalmaLilad&layout=compact&langs_count=8&theme=radical&hide_border=true&hide=html,css" height="165"/>
 </p>
 
-
+![Saanvi's GitHub Stats](./profile/stats.svg)
 ### Connect with Me
 
 - **Email:** [saanvi.research@gmail.com](mailto:saanvi.research@gmail.com)
-- **LinkedIn:** [linkedin.com/in/saanvirangarajan](https://www.linkedin.com/in/saanvirangarajan)
 - **GitHub:** [github.com/SalmaLilad](https://github.com/SalmaLilad)
 - **Personal Site:** [salmalilad.github.io/Profile](https://salmalilad.github.io/Profile)
 
