@@ -17,7 +17,7 @@
 
 ### About Me
 
-I’m **Saanvi Rangarajan**, a high school sophomore from Minnesota developing **uncertainty-aware** and **multimodal** machine learning models for medical imaging and diagnostic medicine. I care deeply about building systems that are not only accurate, but also reliable, interpretable, and ready for real clinical environments.
+I’m **Saanvi Rangarajan**, a high school sophomore from Minnesota developing **uncertainty-aware** and **multimodal** machine learning models for medical imaging, diagnostic medicine, and safety-critical engineering systems (including CHF margin estimation). I care deeply about building systems that are not only accurate, but also reliable, interpretable, and ready for real- world deployment.
 
 - **Stanford AIMI High School Internship** — 1st Place (Perfect Methodology Score) for multimodal pneumonia detection and localization
 - Researching generative AI + Bayesian CNNs for early triage of visible GI bleeding (**ColoScreen**)
