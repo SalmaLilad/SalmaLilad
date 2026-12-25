@@ -53,6 +53,7 @@ Instructor & Teaching Assistant under Prof. Maria Gini — delivered Python lect
 
 **Focus Areas**  
 Medical Imaging AI • Uncertainty Quantification • Multimodal Learning • Domain Adaptation • Generative AI for Healthcare • Interpretability • Time-Series Forecasting • Safety-Critical Systems
+
 **Languages**  
 Python • C++ • Java • R • JavaScript/HTML/CSS • Wolfram
 
