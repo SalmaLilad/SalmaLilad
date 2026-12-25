@@ -115,6 +115,6 @@ Dilemmas and Dangers in AI
 ---
 
 <p align="center">
-  <em>“Building AI that clinicians can trust.”</em><br>
+  <em>“Building uncertainty-aware AI for noisy, real-world data.”</em><br>
   © 2026 Saanvi Rangarajan
 </p>
