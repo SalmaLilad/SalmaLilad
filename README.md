@@ -20,8 +20,8 @@
 I’m **Saanvi Rangarajan**, a high school sophomore from Minnesota developing **uncertainty-aware** and **multimodal** machine learning models for medical imaging and diagnostic medicine. I care deeply about building systems that are not only accurate, but also reliable, interpretable, and ready for real clinical environments.
 
 - **Stanford AIMI High School Internship** — 1st Place (Perfect Methodology Score) for multimodal pneumonia detection and localization
-- Researching generative AI + Bayesian CNNs for early triage of visible rectal bleeding (**ColoScreen**)
-- Extending uncertainty quantification methods from medical imaging to safety-critical industrial sensing (nuclear reactor sensors)
+- Researching generative AI + Bayesian CNNs for early triage of visible GI bleeding (**ColoScreen**)
+- Investigating recurrent architectures (LSTM/RNN with MC Dropout) to estimate normalized critical heat flux (CHF) margin 
 - Co-founder of **CodeUnity**, teaching free CS to 70+ underrepresented middle-school students across 7 states and 3 countries
 
 ---
