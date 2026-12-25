@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Student Researcher | Applied AI & Medical Imaging</strong><br>
-  Building robust, uncertainty-aware machine learning systems for diagnostic medicine, engineering systems with real-world impact.
+  Building robust, uncertainty-aware machine learning models for diagnostic medicine, engineering systems with real-world impact.
 </p>
 
 <p align="center">
