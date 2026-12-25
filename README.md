@@ -55,13 +55,13 @@ Instructor & Teaching Assistant under Prof. Maria Gini — delivered Python lect
 Medical Imaging AI • Uncertainty Quantification • Multimodal Learning • Domain Adaptation • Generative AI for Healthcare • Interpretability • Time-Series Forecasting • Safety-Critical Systems
 
 **Languages**  
-Python • C++ • Java • R • JavaScript/HTML/CSS • Wolfram
+Python • C++ • Java • R • JavaScript/HTML/CSS   • Wolfram Language • MySQL • LaTeX• R • Bash
 
 **ML / CV**  
-PyTorch • scikit-learn • OpenCV • Albumentations • Stable Diffusion • DenseNet • ResNet • Swin Transformer • Torchvision • Optuna
+PyTorch • scikit-learn • OpenCV • Albumentations • Stable Diffusion • LoRA • ComfyUI • Swin Transformer • Torchvision • Optuna
 
-**Other**  
-Git/GitHub • Beautiful Soup • Pandas • NumPy • Tableau • Jupyter
+**Data & bInfrastructure**  
+NumPy • Pandas • Matplotlib • Seaborn • Tableau • Beautiful Soup • Git/GitHub • Electron Microscopy
 
 ---
 
